@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "feature-dev-ai-workflow",
+  "displayName": "Feature Dev AI Workflow",
+  "description": "Multi-agent workflow for building complex, greenfield features. Splits planning, implementation, test design, and review across six specialist agents so author bias never reviews author bias.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Marcus Mansur",
+    "url": "https://github.com/louman"
+  },
+  "homepage": "https://github.com/louman/feature-dev-ai-workflow",
+  "repository": "https://github.com/louman/feature-dev-ai-workflow",
+  "license": "MIT",
+  "keywords": [
+    "feature-development",
+    "tdd",
+    "code-review",
+    "adversarial-review",
+    "multi-agent",
+    "workflow",
+    "planning"
+  ]
+}

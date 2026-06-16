@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "feature-dev-ai-workflow",
+  "owner": {
+    "name": "Marcus Mansur",
+    "url": "https://github.com/louman"
+  },
+  "description": "Multi-agent workflow for building complex, greenfield features. Splits planning, implementation, test design, and review across six specialist agents so author bias never reviews author bias.",
+  "plugins": [
+    {
+      "name": "feature-dev-ai-workflow",
+      "source": "./",
+      "description": "Multi-agent workflow for building complex, greenfield features."
+    }
+  ]
+}
